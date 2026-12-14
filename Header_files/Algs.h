@@ -4,7 +4,6 @@
 #include <vector>
 #include "Collection.h"
 
-// Элемент с наибольшим значением метрики
 template <typename T, typename Metric>
 std::shared_ptr<T> maxByMetric(const Collection<T>& collection, Metric metric) {
     std::shared_ptr<T> best;
